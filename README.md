@@ -1,2 +1,2 @@
-# TSS-Project-Aster-Plasma-and-Ion-Propulsion-Pack
-TSS Project Aster: Plasma and Ion division.
+# TSS Project Aster — Plasma and Ion Propulsion Pack [Open source + 1.6 mobile compatible]
+
